@@ -1,0 +1,252 @@
+
+/* =====================================
+   MY APPROACH SECTION
+===================================== */
+
+#workflow.approach-section {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 2.6fr);
+
+  align-items: center;
+  gap: 48px;
+
+  padding-top: 100px;
+  padding-bottom: 100px;
+
+  border: none;
+}
+
+/* LEFT SIDE HEADING */
+
+.approach-heading {
+  min-width: 0;
+}
+
+.approach-heading .eyebrow {
+  color: #83c9e9;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  margin-bottom: 12px;
+}
+
+.approach-heading h2 {
+  color: #f8fafc;
+  font-size: clamp(30px, 3vw, 44px);
+  font-weight: 750;
+  line-height: 1.12;
+  letter-spacing: -1px;
+  margin-bottom: 18px;
+  max-width: 320px;
+}
+
+.approach-description {
+  color: #94a3b8;
+  font-size: 17px;
+  line-height: 1.65;
+  margin: 0;
+  max-width: 340px;
+}
+
+/* RIGHT SIDE CONTENT */
+
+.approach-content {
+  width: 100%;
+  min-width: 0;
+}
+
+.approach-steps {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 28px;
+}
+
+/* WORKFLOW CARDS */
+
+.approach-card {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+  min-height: 132px;
+  padding: 16px 8px;
+
+  background: linear-gradient(
+    145deg,
+    #0c192d,
+    #081222
+  );
+
+  border: 1px solid #1b2e49;
+  border-radius: 13px;
+  text-align: center;
+
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.approach-card:hover {
+  transform: translateY(-5px);
+  border-color: #38bdf8;
+  box-shadow: 0 8px 30px #38bdf81a;
+}
+
+.approach-card span {
+  color: #cbd5e1;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+  max-width: 105px;
+  overflow-wrap: anywhere;
+}
+
+.approach-card strong {
+  color: #f8fafc;
+  font-weight: 700;
+}
+
+/* CONNECTING ARROWS */
+
+.approach-arrow {
+  position: absolute;
+  right: -24px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #64748b;
+  pointer-events: none;
+}
+
+/* REAL WORLD IMPACT BAR */
+
+.approach-impact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  width: 100%;
+  min-height: 62px;
+  margin-top: 18px;
+  padding: 16px;
+
+  background: linear-gradient(
+    100deg,
+    #2563eb,
+    #9333ea
+  );
+
+  border-radius: 13px;
+
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 750;
+
+  box-shadow: 0 12px 35px -10px #7c3aed80;
+
+  transition: box-shadow 0.25s ease;
+}
+
+.approach-impact:hover {
+  box-shadow: 0 12px 40px -5px #7c3aedaa;
+}
+
+/* KEEP SKILLS CARDS ALIGNED */
+
+#skills .portfolio-skillgrid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 18px;
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 1200px) {
+  #workflow.approach-section {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+    padding-top: 70px;
+    padding-bottom: 70px;
+  }
+
+  .approach-heading h2,
+  .approach-description {
+    max-width: none;
+  }
+
+  #skills .portfolio-skillgrid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+/* SMALL TABLET */
+
+@media (max-width: 750px) {
+  .approach-steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .approach-arrow {
+    display: none;
+  }
+
+  .approach-card {
+    min-height: 120px;
+  }
+
+  #skills .portfolio-skillgrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 480px) {
+  #workflow.approach-section {
+    padding-top: 48px;
+    padding-bottom: 48px;
+    gap: 24px;
+  }
+
+  .approach-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .approach-heading h2 {
+    font-size: 32px;
+  }
+
+  .approach-description {
+    font-size: 15px;
+  }
+
+  .approach-impact {
+    font-size: 16px;
+  }
+
+  #skills .portfolio-skillgrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .approach-card,
+  .approach-impact {
+    transition: none;
+  }
+
+  .approach-card:hover {
+    transform: none;
+  }
+}

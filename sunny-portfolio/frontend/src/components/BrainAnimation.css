@@ -1,0 +1,38 @@
+.ultron-core {
+  position: relative;
+  width: 100%;
+  height: 440px;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  isolation: isolate;
+  overflow: hidden;
+  background: transparent;
+}
+
+.ultron-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  filter: drop-shadow(0 0 12px rgba(38, 196, 255, 0.18));
+}
+
+@media (max-width: 1050px) {
+  .ultron-core {
+    height: 380px;
+  }
+}
+
+@media (max-width: 850px) {
+  .ultron-core {
+    height: 350px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ultron-core {
+    height: 290px;
+  }
+}
