@@ -51,8 +51,8 @@ export default function Contact() {
 
     try {
       await emailjs.send(
-        "service_3v0ksss",
-        "template_xfef5vq",
+        "service_2vuyfhg",
+        "template_86nl5as",
         {
           name: String(data.get("name") || ""),
           email: String(data.get("email") || ""),
@@ -61,7 +61,7 @@ export default function Contact() {
           time: new Date().toLocaleString(),
         },
         {
-          publicKey: "4ajFJ3gBpAP_YZJ_9",
+          publicKey: "lsYXx7UX7odGQOHDM",
         }
       );
 
