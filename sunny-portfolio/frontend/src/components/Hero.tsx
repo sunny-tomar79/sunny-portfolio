@@ -40,7 +40,7 @@ const technologies = [
 
 const statistics = [
   {
-    number: "6+",
+    number: "15+",
     label: "DS & BI Projects",
     icon: Code2,
     color: "#38BDF8",
@@ -52,13 +52,13 @@ const statistics = [
     color: "#22D3EE",
   },
   {
-    number: "4+",
+    number: "15+",
     label: "Core Certifications",
     icon: Award,
     color: "#A78BFA",
   },
   {
-    number: "2025–26",
+    number: "2025–27",
     label: "Experience & Internships",
     icon: Briefcase,
     color: "#38BDF8",

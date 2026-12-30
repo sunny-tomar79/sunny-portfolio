@@ -11,7 +11,7 @@ const certificates = [
     logo: "data-analytics-essentials badge.png",
     fallback: "CISCO",
     color: "#38bdf8",
-    file: "data-analytics-essentials badge.png",
+    file: "Cisco verified Data_Analytics_Essentials_certificate.pdf",
   },
   {
     title: "Machine Learning I",
@@ -19,7 +19,7 @@ const certificates = [
     logo: "columbia.png",
     fallback: "CU",
     color: "#60a5fa",
-    file: "Columbia + cerficate Machine learning.pdf",
+    file: "Machine learning columbia certificate.pdf",
   },
   {
     title: "NASA Space Apps Challenge 2026",
@@ -27,7 +27,23 @@ const certificates = [
     logo: "nasa.jpg",
     fallback: "NASA",
     color: "#38bdf8",
-    file: "ai certification data science.pdf",
+    file: "certificate_sunny.t_2026__n_a_s_a__space__apps__challenge (1).jpeg",
+  },
+  {
+    title: "Professional Diploma in Data Science",
+    issuer: "Boston Institute of Analytics",
+    logo: "boston.png",
+    fallback: "BIA",
+    color: "#38bdf8",
+    file: "Sunny_Tomar_DATA_SCIENCE_Certificate_Boston.pdf",
+  },
+  {
+    title: "Professional Diploma in Artificial Intelligence",
+    issuer: "Boston Institute of Analytics",
+    logo: "boston.png",
+    fallback: "BIA",
+    color: "#a78bfa",
+    file: "Sunny_Tomar_ARTIFICIAL_INTELLIGENCE_Certificate_Boston.pdf",
   },
   {
     title: "Google Analytics Certification",
@@ -231,14 +247,14 @@ export default function Certifications() {
                 <iframe
                   src={
                     certificatePath +
-                    selected.file +
+                    encodeURIComponent(selected.file) +
                     "#toolbar=0&navpanes=0"
                   }
                   title={selected.title}
                 />
               ) : (
                 <img
-                  src={certificatePath + selected.file}
+                  src={certificatePath + encodeURIComponent(selected.file)}
                   alt={selected.title}
                   draggable={false}
                   onContextMenu={(event) => event.preventDefault()}
